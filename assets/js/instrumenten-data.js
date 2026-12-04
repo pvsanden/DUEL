@@ -366,6 +366,25 @@ window.DUEL_INSTRUMENTEN = [
     status: "gepubliceerd"
   },
   {
+    titel: "Twee brieven aan de studenten",
+    groep: "begeleiden", type: "Leestekst",
+    principes: [5, 6, 7],
+    beschrijving: "Twee brieven van een docent aan de starters in de oriënteringsfase, geschreven na een woensdagsessie: over de onzekerheid bij het begin van de opleiding en over een sessie waarin de planning bewust werd losgelaten.",
+    duiding: {
+      ontstaan: "Geschreven in oktober 2022, kort na de start van de vernieuwde oriënteringsfase, na een online werksessie over de gelaagdheid van de persoon en na een open woensdagsessie.",
+      zie: "Een docent die zich als persoon laat zien: hij benoemt de zelfbekommernissen van studenten en ook zijn eigen twijfels. De synthesetaak als middel om te leren, niet om in orde te zijn. Dezelfde kaders (welbevinden, betrokkenheid, gelaagdheid) die de docent op zichzelf en op de sessie toepast, en de uitnodiging aan studenten om dat ook te doen.",
+      context: "Geschreven voor één groep starters, in een periode waarin de opleiding en de werkwijze nog nieuw waren. De termen zijn bij de publicatie in een kader verklaard; de ondertekening is weggelaten.",
+      vraag: "Hoe laat jij als opleider aan studenten merken wat jij zelf meemaakt in hun leerproces?"
+    },
+    bron: ["2022-2023/Duel/O-fase/mededelingen/Brief - Gelaagdheid van de persoon – PVS_22-10-08.docx", "2022-2023/Duel/O-fase/mededelingen/Brief - Open sessie - PVS_22-10-20.docx"],
+    downloads: [
+      { label: "Na de werksessie over de gelaagdheid van de persoon", href: "bronteksten/brief-aan-de-studenten-gelaagdheid-van-de-persoon-2022-10.pdf", toelichting: "8 oktober 2022" },
+      { label: "Na een open sessie", href: "bronteksten/brief-aan-de-studenten-na-een-open-sessie-2022-10.pdf", toelichting: "20 oktober 2022" }
+    ],
+    datum: "oktober 2022",
+    status: "gepubliceerd"
+  },
+  {
     titel: "360°-evaluatie: werkdocument",
     groep: "begeleiden", type: "Visietekst",
     principes: [8],
@@ -565,6 +584,22 @@ window.DUEL_INSTRUMENTEN = [
     bron: ["2021-2022/Z_vernieuwing/pedagogisch-didactische ondersteuning/stagebegeleider zijn/begeleiden van voorbereidend denkwerk_denkkader_21-03-31-2.docx"],
     download: "bronteksten/voorbereidend-denkwerk-denk-en-begeleidingskader-2021-03.pdf",
     datum: "maart 2021",
+    status: "gepubliceerd"
+  },
+  {
+    titel: "Ervaringsgericht werken als houding",
+    groep: "aanloop", type: "Leestekst",
+    principes: [7, 1],
+    beschrijving: "Een antwoord aan studenten die het strijdig vonden dat de opleiding ervaringsgericht werken predikte, maar wel een stageplanning een maand op voorhand vroeg: ervaringsgericht werken als houding, niet als techniek die alles pas op het moment zelf laat ontstaan.",
+    duiding: {
+      ontstaan: "Geschreven door het praktijkteam van de reguliere opleiding in december 2017, voor studenten van de tweede fase die hun bedenkingen uitten bij de stagekalender. Nadien gebruikt in de stagepools en in het opleidingsonderdeel Opvoedingskader 2. Deze versie dateert van december 2022.",
+      zie: "Een opleiding die de kritiek van studenten ernstig neemt en ze deels gelijk geeft. Het beeld van het geschenk en de verpakking. Inlevingsvermogen en verbeeldingskracht als manier om vooruit te denken zonder de kinderen uit het oog te verliezen.",
+      context: "Geschreven voor de stages in de tweede fase van de reguliere opleiding, met de stagekalender van dat moment. De afkortingen zijn bij de publicatie in een kader verklaard.",
+      vraag: "Waar vraagt jouw opleiding van studenten iets wat ze zelf niet helemaal kan waarmaken, en hoe ga je daarmee om?"
+    },
+    bron: ["2022-2023/OPK/OPK-2/Lessen/Les 10_examen/EG als houding.docx"],
+    download: "bronteksten/ervaringsgericht-werken-als-houding-2017-12.pdf",
+    datum: "december 2017",
     status: "gepubliceerd"
   },
   {
