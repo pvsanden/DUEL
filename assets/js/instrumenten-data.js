@@ -312,6 +312,22 @@ window.DUEL_INSTRUMENTEN = [
 
   // ---------- Begeleiden en beoordelen ----------
   {
+    titel: "Instructiefiche synthesetaak",
+    groep: "begeleiden", type: "Leidraad",
+    principes: [9, 5, 8],
+    beschrijving: "Hoe de student in de oriënteringsfase zijn verwerking van de theorie zichtbaar maakt: per module één synthesetaak, die doorheen het semester groeit en de basis vormt van de beoordeling.",
+    duiding: {
+      ontstaan: "Opgesteld door het opleidingsteam voor de vernieuwde oriënteringsfase (versie van 29 augustus 2022). Eén fiche voor de vier modules, waar er eerder per module een eigen opdracht was.",
+      zie: "Drie vragen bij elk concept: wat betekent het (correct begrijpen), hoe verhoud ik me ertoe als persoon (doorleefd begrijpen), en hoe hangt het samen (relaties leggen). Daarnaast vijf leerkwaliteiten, de houding waarmee iemand leert. De praktische richtlijnen zijn opvallend: dateren, nummeren en niets wissen, maar doorkruisen en aanvullen. De taak is \"te allen tijde definitief en voorlopig\": het spoor van het denken telt evenveel als het resultaat, en is het aangrijpingspunt voor de begeleider.",
+      context: "De fiche verwijst naar de concretisering van elke module, naar het groeiportfolio op het leerplatform en naar het syntheseformulier voor de eindbeoordeling (op deze pagina gepubliceerd).",
+      vraag: "Laten jouw opdrachten een student toe om zich te tonen in zijn evoluerend begrijpen, ook waar dat (nog) niet overeenstemt met hoe de theorie het bedoelt, zodat je hem kunt benaderen waar hij inhoudelijk staat? Of belonen ze vooral het afgewerkte eindresultaat?"
+    },
+    bron: ["2022-2023/Duel/O-fase/evaluatie/Synthesetaak instructie_22-08-29.docx"],
+    download: "bronteksten/instructiefiche-synthesetaak-orienteringsfase-2022-08.pdf",
+    datum: "29 augustus 2022",
+    status: "gepubliceerd"
+  },
+  {
     titel: "Syntheseformulieren voor de oriënteringsfase en de uitdagingenfase",
     groep: "begeleiden", type: "Evaluatie en feedback",
     principes: [8, 1],
