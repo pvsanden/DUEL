@@ -388,7 +388,7 @@ window.DUEL_INSTRUMENTEN = [
     beschrijving: "Twee brieven van een docent aan de starters in de oriënteringsfase, geschreven na een woensdagsessie: over de onzekerheid bij het begin van de opleiding en over een sessie waarin de planning bewust werd losgelaten.",
     duiding: {
       ontstaan: "Geschreven in oktober 2022, kort na de start van de vernieuwde oriënteringsfase, na een online werksessie over de gelaagdheid van de persoon en na een open woensdagsessie.",
-      zie: "Een docent die zich als persoon laat zien: hij benoemt de zelfbekommernissen van studenten en ook zijn eigen twijfels. De synthesetaak als middel om te leren, niet om in orde te zijn. Dezelfde kaders (welbevinden, betrokkenheid, gelaagdheid) die de docent op zichzelf en op de sessie toepast, en de uitnodiging aan studenten om dat ook te doen.",
+      zie: "Een docent die zich als persoon laat zien: hij benoemt de zelfbekommernissen van studenten en ook zijn eigen twijfels. De synthesetaak als middel om te leren, niet om in orde te zijn. Dezelfde kaders (welbevinden, betrokkenheid, gelaagdheid) die de docent op zichzelf en op de sessie toepast, en de uitnodiging aan studenten om dat ook te doen. De brief na de open sessie doorloopt alle bewegingen van congruent opleiden: voordoen, zichtbaar maken, de eigen ervaring reconstrueren, vertalen naar de kinderen en de opleiding zelf bevragen (zie het principe congruentie).",
       context: "Geschreven voor één groep starters, in een periode waarin de opleiding en de werkwijze nog nieuw waren. De termen zijn bij de publicatie in een kader verklaard; de ondertekening is weggelaten.",
       vraag: "Hoe laat jij als opleider aan studenten merken wat jij zelf meemaakt in hun leerproces?"
     },
