@@ -54,7 +54,7 @@ window.DUEL_INSTRUMENTEN = [
     titel: "Raamkader leersituaties en begeleidingsrollen",
     groep: "kader", type: "Raamkader",
     principes: [4, 9, 6],
-    beschrijving: "Vier soorten leersituaties naast elkaar: zelfstandig leren door doen in de praktijk, werkbegeleiding door de mentor, supervisie of coaching door een reflectiebegeleider, en studie en training op de hogeschool. Per situatie: wie, vertrekpunt, focus en accent.",
+    beschrijving: "Drie leersituaties naast elkaar: de praktijk (zelfstandig leren door doen), de praktijkbegeleiding (werkbegeleiding door de mentor, en supervisie of coaching door een reflectiebegeleider) en studie en training op de hogeschool. Per situatie: wie, vertrekpunt, focus en accent.",
     duiding: {
       ontstaan: "Opgesteld in juni 2020, bij de start van Duel. De studenten stonden van bij de eerste dag in de volle praktijk. Het raamkader moest duidelijk maken wat studenten, mentoren, docenten en begeleiders waar wel en niet van elkaar mochten verwachten.",
       zie: "Reflectief ervaringsleren als integratie van praktijk, theorie en persoon. Inductief en deductief leren als complementaire wegen. En de gedachte dat afbakening geruststelt: wat hier en nu niet kan, krijgt elders en op een ander moment wél de volle aandacht. Een voorloper staat in de visietekst over reflectiebekwaamheid (ca. 2012–2013).",
