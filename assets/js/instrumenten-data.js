@@ -29,7 +29,8 @@ window.DUEL_GROEPEN = [
   { id: "opbouw", titel: "De opbouw", tekst: "Hoe de oriënteringsfase en de uitdagingenfase in elkaar zaten. Een overzicht van het geheel in zes semesters staat op de pagina <a href=\"opbouw.html#semesters\">Opbouw</a>." },
   { id: "inhoud", titel: "De inhoudelijke invulling", tekst: "Wat studenten leerden en lazen: de raamkaders van de modules, de uitdagingen met hun leercyclus, en de leesteksten (\"mandjes\")." },
   { id: "begeleiden", titel: "Begeleiden en beoordelen", tekst: "Instrumenten waarmee begeleiders en studenten het leren volgden en beoordeelden." },
-  { id: "aanloop", titel: "Aanloop in de reguliere opleiding", tekst: "Teksten uit de reguliere opleiding, de meeste van vóór Duel, waarin al veel van het latere denken zit of waarmee het team in Duel verder werkte." }
+  { id: "aanloop", titel: "Aanloop in de reguliere opleiding", tekst: "Teksten uit de reguliere opleiding, de meeste van vóór Duel, waarin al veel van het latere denken zit of waarmee het team in Duel verder werkte." },
+  { id: "zijweg", titel: "Een zijweg", tekst: "Geen tekst over de opleiding, wel over kijken naar kleuters en naar wie hen begeleidt. Hij laat zien hoe rijk en genuanceerd de ervaringsgerichte visie is die als rode draad door Duel liep." }
 ];
 
 window.DUEL_INSTRUMENTEN = [
@@ -632,6 +633,24 @@ window.DUEL_INSTRUMENTEN = [
     bron: ["2021-2022/Duel/sem 1/evaluatie/synthese orientering/Leerkwaliteiten .docx"],
     download: "bronteksten/leerkwaliteiten-hoe-zit-je-in-je-leren-2021.pdf",
     datum: "september 2021",
+    status: "gepubliceerd"
+  },
+
+  // ---------- Een zijweg ----------
+  {
+    titel: "Orde (leren) scheppen in chaos: ervaringsgerichte analyse van klasobservaties",
+    groep: "zijweg", type: "Leestekst",
+    principes: [8, 9, 5, 3],
+    beschrijving: "Tien korte video-opnames uit kleuterklassen, besproken tot op het niveau van één zin of één handeling: een onthaal met drie kalenders, twee keer knutselen, twee keer een activiteit kiezen, een blokkentoren. De beschrijvingen volstaan om de bespreking te volgen.",
+    duiding: {
+      ontstaan: "Een werkdocument van november 1995, nooit gepubliceerd, geschreven om begeleiders en leerkrachten te leren observatiemateriaal ervaringsgericht te analyseren, \"op het droge\". Veel van deze analyses kregen later een plaats in het boek Kleurig klashouden.",
+      zie: "Eén analyseschema: van wat er gebeurt naar welbevinden en betrokkenheid, naar de mentale activiteit die een activiteit van kinderen vraagt, naar wat er omgaat in wie de activiteit begeleidt, en pas dan naar alternatieven. De voorafgaande bedenkingen zeggen eerlijk dat wie kan stilzetten en terugspoelen gemakkelijk praten heeft, en dat de analyse niet het laatste woord is. De fragmenten staan in paren: een knutselmoment dat elke stap stuurt en een waarin kinderen elkaar helpen, een keuzemoment dat moeizaam loopt en een dat lukt.",
+      context: "Geschreven over leerkrachten in hun eigen klas, niet over studenten. Het is een zijweg: elk fragment staat op zichzelf en kan apart gelezen worden. Namen van kinderen zijn vervangen; leerkrachten en scholen worden niet genoemd.",
+      vraag: "Wat zou jij opmerken bij een onthaal, een knutselmoment of een keuzemoment, en wat vraag je je af over wie de activiteit begeleidt?"
+    },
+    bron: ["CEGO/95-105_analyse filmfragmenten.doc"],
+    download: "bronteksten/orde-scheppen-in-chaos-analyse-van-klasobservaties-1995-11.pdf",
+    datum: "november 1995",
     status: "gepubliceerd"
   }
 ];
